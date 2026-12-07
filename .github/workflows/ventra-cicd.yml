@@ -32,7 +32,7 @@ jobs:
           NEXT_TELEMETRY_DISABLED: 1
           # If your build script applies DB migrations (it does on Vercel),
           # add the same variables you'll use in production as repo secrets:
-          DATABASE_URL_VENTRA: ${{ secrets.DATABASE_URL }}
+          DATABASE_URL: ${{ secrets.DATABASE_URL_VENTRA }}
 
       - name: Remove dev dependencies
         run: npm prune --omit=dev
